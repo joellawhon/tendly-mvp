@@ -1,0 +1,39 @@
+name: smart_garden_coach
+description: A Smart Garden Coach app with Firebase integration
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.25.4
+  firebase_auth: ^4.17.4
+  cloud_firestore: ^4.16.1
+  firebase_storage: ^11.6.7
+  firebase_messaging: ^14.7.10
+  provider: ^6.1.2
+  cached_network_image: ^3.3.1
+  image_picker: ^1.0.7
+  file_picker: ^6.1.1
+  cloud_functions: ^4.6.5
+  flutter_local_notifications: ^16.3.2
+  geolocator: ^10.1.0
+  google_mlkit_text_recognition: ^0.12.0
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  firebase_auth_mocks: ^0.13.0
+  fake_cloud_firestore: ^2.4.1+1
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    

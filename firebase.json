@@ -1,0 +1,54 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smart-garden-coach",
+          "appId": "1:674543963421:android:34e17bf12c758121daa5f4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "smart-garden-coach",
+          "appId": "1:674543963421:ios:3200d1f891ef38ecdaa5f4",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "smart-garden-coach",
+          "appId": "1:674543963421:ios:3200d1f891ef38ecdaa5f4",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smart-garden-coach",
+          "configurations": {
+            "android": "1:674543963421:android:34e17bf12c758121daa5f4",
+            "ios": "1:674543963421:ios:3200d1f891ef38ecdaa5f4",
+            "macos": "1:674543963421:ios:3200d1f891ef38ecdaa5f4",
+            "web": "1:674543963421:web:9fac3ec90750de2edaa5f4",
+            "windows": "1:674543963421:web:9998724b6afbc853daa5f4"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

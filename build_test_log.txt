@@ -1,0 +1,1580 @@
+=== Smart Garden Coach Build and Test Report ===
+Date: Fri Oct 31 13:12:21 EDT 2025
+Project Directory: /Users/joel.lawhon/Documents/smart_garden_coach
+
+[0;34m[INFO][0m Starting automated build and test process...
+[0;34m[INFO][0m === ENVIRONMENT VALIDATION ===
+[0;32m[SUCCESS][0m Flutter found: Flutter 3.35.6 • channel stable • https://github.com/flutter/flutter.git
+[0;32m[SUCCESS][0m pubspec.yaml found
+[0;32m[SUCCESS][0m Requirements file found
+[0;34m[INFO][0m === DEPENDENCY MANAGEMENT ===
+[0;34m[INFO][0m Running flutter clean...
+[0;32m[SUCCESS][0m Flutter clean completed
+[0;34m[INFO][0m Running flutter pub get...
+[0;32m[SUCCESS][0m Dependencies resolved
+[0;34m[INFO][0m === CODE ANALYSIS ===
+[0;34m[INFO][0m Running flutter analyze...
+[1;33m[WARNING][0m Static analysis found issues:
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Analyzing smart_garden_coach...                                 
+
+warning • Unused import: 'package:flutter/material.dart' • integration_test/app_test.dart:1:8 • unused_import
+warning • Unused import: 'screens/onboarding/welcome_screen.dart' • lib/main.dart:16:8 • unused_import
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:104:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:105:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:106:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:108:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:114:32 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps • lib/screens/auth/login_screen.dart:22:28 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/dashboard_screen.dart:138:22 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/screens/dashboard/dashboard_screen.dart:233:13 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/dashboard/dashboard_screen.dart:234:13 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/dashboard/dashboard_screen.dart:235:13 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/dashboard/dashboard_screen.dart:236:13 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/dashboard/dashboard_screen.dart:237:13 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/dashboard/dashboard_screen.dart:238:13 • avoid_print
+   info • Use 'const' with the constructor to improve performance • lib/screens/dashboard/dashboard_screen.dart:254:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/dashboard/dashboard_screen.dart:256:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/dashboard/dashboard_screen.dart:259:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/dashboard/engagement_dashboard.dart:338:29 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:404:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:415:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:438:50 • deprecated_member_use
+   info • Unnecessary braces in a string interpolation • lib/screens/dashboard/engagement_dashboard.dart:469:26 • unnecessary_brace_in_string_interps
+   info • Unnecessary braces in a string interpolation • lib/screens/dashboard/engagement_dashboard.dart:474:30 • unnecessary_brace_in_string_interps
+   info • Unnecessary braces in a string interpolation • lib/screens/dashboard/engagement_dashboard.dart:479:23 • unnecessary_brace_in_string_interps
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:491:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:502:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:599:26 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard/engagement_dashboard.dart:622:46 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/dashboard/engagement_dashboard.dart:878:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/dashboard/engagement_dashboard.dart:879:36 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/dashboard/engagement_dashboard.dart:888:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/dashboard/engagement_dashboard.dart:889:36 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:37:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:81:17 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:85:17 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:87:17 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:92:17 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/my_garden_screen.dart:94:38 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:98:17 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/my_garden_screen.dart:99:38 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/my_garden_screen.dart:127:40 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:132:17 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/my_garden_screen.dart:133:38 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:169:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:170:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:171:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:172:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:173:11 • avoid_print
+   info • Use 'const' with the constructor to improve performance • lib/screens/garden/my_garden_screen.dart:194:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/garden/my_garden_screen.dart:195:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/garden/my_garden_screen.dart:196:52 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/garden/my_garden_screen.dart:197:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/garden/my_garden_screen.dart:200:28 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:294:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:295:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:296:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:297:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:313:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/garden/my_garden_screen.dart:356:9 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/garden/my_garden_screen.dart:520:22 • deprecated_member_use
+   info • Unnecessary braces in a string interpolation • lib/screens/garden/plant_detail_screen.dart:239:33 • unnecessary_brace_in_string_interps
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/screens/garden/yard_setup_screen.dart:78:23 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/screens/garden/yard_setup_screen.dart:79:23 • deprecated_member_use
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/screens/garden/yard_setup_screen.dart:92:23 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/screens/garden/yard_setup_screen.dart:93:23 • deprecated_member_use
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/screens/garden/yard_setup_screen.dart:101:23 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/screens/garden/yard_setup_screen.dart:102:23 • deprecated_member_use
+   info • Use a 'SizedBox' to add whitespace to a layout • lib/screens/garden/yard_setup_screen.dart:305:16 • sized_box_for_whitespace
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/yard_setup_screen.dart:338:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/yard_setup_screen.dart:360:21 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/garden/yard_setup_screen.dart:362:28 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:190:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:217:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:242:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:307:57 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:314:41 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/screens/onboarding/branded_welcome_screen.dart:334:17 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:352:57 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/screens/onboarding/branded_welcome_screen.dart:359:15 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:379:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:416:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/onboarding/branded_welcome_screen.dart:445:53 • deprecated_member_use
+warning • Unused import: '../dashboard/dashboard_screen.dart' • lib/screens/onboarding/photo_upload_screen.dart:9:8 • unused_import
+   info • Don't use 'BuildContext's across async gaps • lib/screens/onboarding/photo_upload_screen.dart:164:28 • use_build_context_synchronously
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/onboarding/photo_upload_screen.dart:210:21 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/onboarding/photo_upload_screen.dart:265:32 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/onboarding/photo_upload_screen.dart:268:42 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/onboarding/photo_upload_screen.dart:289:42 • use_build_context_synchronously
+   info • The private field _selectedPlants could be 'final' • lib/screens/receipt/receipt_scan_screen.dart:18:16 • prefer_final_fields
+   info • Don't invoke 'print' in production code • lib/screens/receipt/receipt_scan_screen.dart:396:11 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/screens/receipt/receipt_scan_screen.dart:408:9 • use_build_context_synchronously
+   info • The private field _isLoading could be 'final' • lib/screens/search/plant_search_screen.dart:17:8 • prefer_final_fields
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/search/plant_search_screen.dart:297:21 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/search/plant_search_screen.dart:356:32 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/search/plant_search_screen.dart:359:42 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/search/plant_search_screen.dart:380:42 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/search/plant_search_screen.dart:527:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/search/plant_search_screen.dart:562:30 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/search/plant_search_screen.dart:563:37 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:109:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:117:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:119:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:137:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:139:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:166:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:168:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:189:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:213:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/firebase_service.dart:260:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/notification_service.dart:19:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/notification_service.dart:40:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/notification_service.dart:66:3 • avoid_print
+warning • Unused import: 'dart:io' • lib/services/receipt_scanning_service.dart:1:8 • unused_import
+   info • The imported package 'timezone' isn't a dependency of the importing package • lib/services/smart_notification_service.dart:8:8 • depend_on_referenced_packages
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/theme/pyramid_theme.dart:161:9 • deprecated_member_use
+   info • 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/theme/pyramid_theme.dart:162:9 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme/pyramid_theme.dart:184:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme/pyramid_theme.dart:197:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme/pyramid_theme.dart:234:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme/pyramid_theme.dart:238:63 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/theme/pyramid_theme.dart:245:20 • prefer_const_constructors
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:283:20 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:284:31 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:289:21 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:294:20 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:295:31 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:304:21 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:305:31 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:310:21 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/theme/pyramid_theme.dart:311:31 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme/pyramid_theme.dart:377:44 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/yard_map_widget.dart:10:9 • use_super_parameters
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:42:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:51:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:58:13 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:61:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:67:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:69:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:77:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:82:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/yard_map_widget.dart:97:7 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/yard_map_widget.dart:269:39 • deprecated_member_use
+  error • Undefined name 'PyramidTheme' • test/brand_theme_test.dart:20:21 • undefined_identifier
+   info • 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion • test/brand_theme_test.dart:23:80 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion • test/brand_theme_test.dart:27:87 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion • test/brand_theme_test.dart:31:93 • deprecated_member_use
+  error • Undefined name 'PyramidTheme' • test/brand_theme_test.dart:36:21 • undefined_identifier
+  error • Undefined name 'PyramidTheme' • test/brand_theme_test.dart:50:21 • undefined_identifier
+  error • Undefined name 'PyramidTheme' • test/brand_theme_test.dart:64:21 • undefined_identifier
+  error • Undefined name 'PyramidTheme' • test/brand_theme_test.dart:74:21 • undefined_identifier
+  error • Undefined name 'PyramidTheme' • test/brand_theme_test.dart:82:21 • undefined_identifier
+  error • Undefined name 'firebaseService' • test/firebase_service_test.dart:103:16 • undefined_identifier
+  error • Undefined name 'firebaseService' • test/firebase_service_test.dart:104:16 • undefined_identifier
+  error • Undefined name 'firebaseService' • test/firebase_service_test.dart:122:16 • undefined_identifier
+  error • Undefined name 'firebaseService' • test/firebase_service_test.dart:123:16 • undefined_identifier
+warning • The class 'DocumentSnapshot' shouldn't be extended, mixed in, or implemented because it's sealed • test/plant_model_test.dart:109:1 • subtype_of_sealed_class
+   info • Use 'const' with the constructor to improve performance • test/yard_map_widget_test.dart:106:9 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • test/yard_map_widget_test.dart:107:17 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • test/yard_map_widget_test.dart:108:19 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • test/yard_map_widget_test.dart:109:23 • prefer_const_literals_to_create_immutables
+
+161 issues found. (ran in 5.4s)
+[0;34m[INFO][0m === REQUIREMENTS VALIDATION ===
+[0;34m[INFO][0m Validating brand colors implementation...
+[0;32m[SUCCESS][0m Brand color #442B48 found in codebase
+[0;32m[SUCCESS][0m Brand color #F19A3E found in codebase
+[0;32m[SUCCESS][0m Brand color #B6DC76 found in codebase
+[0;32m[SUCCESS][0m Brand color #726E60 found in codebase
+[0;32m[SUCCESS][0m Brand color #F8F4F9 found in codebase
+[0;32m[SUCCESS][0m All brand colors implemented
+[0;34m[INFO][0m Validating core feature implementation...
+[0;32m[SUCCESS][0m Required file found: lib/screens/dashboard/engagement_dashboard.dart
+[0;32m[SUCCESS][0m Required file found: lib/widgets/yard_map_widget.dart
+[0;32m[SUCCESS][0m Required file found: lib/screens/garden/yard_setup_screen.dart
+[0;32m[SUCCESS][0m Required file found: lib/screens/garden/my_garden_screen.dart
+[0;32m[SUCCESS][0m Required file found: lib/services/firebase_service.dart
+[0;32m[SUCCESS][0m Required file found: lib/models/plant_model.dart
+[0;32m[SUCCESS][0m Required file found: lib/theme/pyramid_theme.dart
+[0;34m[INFO][0m Core files validation: 7/7 files found
+[0;34m[INFO][0m Validating MVP engagement loop components...
+[0;32m[SUCCESS][0m MVP component found: engagement_dashboard
+[0;32m[SUCCESS][0m MVP component found: smart.*notification
+[0;32m[SUCCESS][0m MVP component found: plant.*identification
+[0;32m[SUCCESS][0m MVP component found: yard.*map
+[0;32m[SUCCESS][0m MVP component found: customization
+[0;34m[INFO][0m === BUILD VALIDATION ===
+[0;34m[INFO][0m Attempting to build for web...
+[0;32m[SUCCESS][0m Build completed successfully
+[0;34m[INFO][0m Build artifacts created in build/web/
+[0;34m[INFO][0m === TEST EXECUTION ===
+[0;34m[INFO][0m Running unit tests...
+[1;33m[WARNING][0m Some tests failed:
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+00:00 +0: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart                                                                                                      Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+00:01 +0: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart                                                                                                      test/firebase_service_test.dart:103:16: Error: Undefined name 'firebaseService'.
+        expect(firebaseService.toString().contains(method) || 
+               ^^^^^^^^^^^^^^^
+test/firebase_service_test.dart:104:16: Error: Undefined name 'firebaseService'.
+               firebaseService.runtimeType.toString().contains('FirebaseService'),
+               ^^^^^^^^^^^^^^^
+test/firebase_service_test.dart:122:16: Error: Undefined name 'firebaseService'.
+        expect(firebaseService.toString().contains(method) || 
+               ^^^^^^^^^^^^^^^
+test/firebase_service_test.dart:123:16: Error: Undefined name 'firebaseService'.
+               firebaseService.runtimeType.toString().contains('FirebaseService'),
+               ^^^^^^^^^^^^^^^
+00:02 +0: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart                                                                                                      00:03 +0: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart                                                                                                      00:03 +0 -1: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart [E]                                                                                               
+  Failed to load "/Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart":
+  Compilation failed for testPath=/Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart: test/firebase_service_test.dart:103:16: Error: Undefined name 'firebaseService'.
+          expect(firebaseService.toString().contains(method) || 
+                 ^^^^^^^^^^^^^^^
+  test/firebase_service_test.dart:104:16: Error: Undefined name 'firebaseService'.
+                 firebaseService.runtimeType.toString().contains('FirebaseService'),
+                 ^^^^^^^^^^^^^^^
+  test/firebase_service_test.dart:122:16: Error: Undefined name 'firebaseService'.
+          expect(firebaseService.toString().contains(method) || 
+                 ^^^^^^^^^^^^^^^
+  test/firebase_service_test.dart:123:16: Error: Undefined name 'firebaseService'.
+                 firebaseService.runtimeType.toString().contains('FirebaseService'),
+                 ^^^^^^^^^^^^^^^
+  .
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart -p vm --plain-name 'loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart'
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 910:11    DefaultResidentCompiler._compile.<fn>
+  dart:async/zone.dart 1538:47                     _rootRunUnary
+  dart:async/zone.dart 1429:19                     _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 1525:13                     _rootRun
+  dart:async/zone.dart 1422:19                     _CustomZone.run
+  dart:async/zone.dart 1321:7                      _CustomZone.runGuarded
+  dart:async/zone.dart 1362:23                     _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 194:5      _RawReceivePort._handleMessage
+  
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+test/brand_theme_test.dart:20:21: Error: Undefined name 'PyramidTheme'.
+      final theme = PyramidTheme.lightTheme;
+                    ^^^^^^^^^^^^
+test/brand_theme_test.dart:36:21: Error: Undefined name 'PyramidTheme'.
+      final theme = PyramidTheme.lightTheme;
+                    ^^^^^^^^^^^^
+test/brand_theme_test.dart:50:21: Error: Undefined name 'PyramidTheme'.
+      final theme = PyramidTheme.lightTheme;
+                    ^^^^^^^^^^^^
+test/brand_theme_test.dart:64:21: Error: Undefined name 'PyramidTheme'.
+      final theme = PyramidTheme.lightTheme;
+                    ^^^^^^^^^^^^
+test/brand_theme_test.dart:74:21: Error: Undefined name 'PyramidTheme'.
+      final theme = PyramidTheme.lightTheme;
+                    ^^^^^^^^^^^^
+test/brand_theme_test.dart:82:21: Error: Undefined name 'PyramidTheme'.
+      final theme = PyramidTheme.lightTheme;
+                    ^^^^^^^^^^^^
+00:06 +0 -2: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/brand_theme_test.dart [E]                                                                                                    
+  Failed to load "/Users/joel.lawhon/Documents/smart_garden_coach/test/brand_theme_test.dart":
+  Compilation failed for testPath=/Users/joel.lawhon/Documents/smart_garden_coach/test/brand_theme_test.dart: test/brand_theme_test.dart:20:21: Error: Undefined name 'PyramidTheme'.
+        final theme = PyramidTheme.lightTheme;
+                      ^^^^^^^^^^^^
+  test/brand_theme_test.dart:36:21: Error: Undefined name 'PyramidTheme'.
+        final theme = PyramidTheme.lightTheme;
+                      ^^^^^^^^^^^^
+  test/brand_theme_test.dart:50:21: Error: Undefined name 'PyramidTheme'.
+        final theme = PyramidTheme.lightTheme;
+                      ^^^^^^^^^^^^
+  test/brand_theme_test.dart:64:21: Error: Undefined name 'PyramidTheme'.
+        final theme = PyramidTheme.lightTheme;
+                      ^^^^^^^^^^^^
+  test/brand_theme_test.dart:74:21: Error: Undefined name 'PyramidTheme'.
+        final theme = PyramidTheme.lightTheme;
+                      ^^^^^^^^^^^^
+  test/brand_theme_test.dart:82:21: Error: Undefined name 'PyramidTheme'.
+        final theme = PyramidTheme.lightTheme;
+                      ^^^^^^^^^^^^
+  .
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/brand_theme_test.dart -p vm --plain-name 'loading /Users/joel.lawhon/Documents/smart_garden_coach/test/brand_theme_test.dart'
+00:06 +0 -2: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/firebase_service_test.dart [E]                                                                                               
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 910:11    DefaultResidentCompiler._compile.<fn>
+  dart:async/zone.dart 1538:47                     _rootRunUnary
+  dart:async/zone.dart 1429:19                     _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 1525:13                     _rootRun
+  dart:async/zone.dart 1422:19                     _CustomZone.run
+  dart:async/zone.dart 1321:7                      _CustomZone.runGuarded
+  dart:async/zone.dart 1362:23                     _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 194:5      _RawReceivePort._handleMessage
+  
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+00:09 +0 -2: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart                                                                                                   00:09 +0 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: (setUpAll)                                                                                               00:09 +0 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: MVP Engagement Loop Validation should have all four engagement loop components                           00:09 +1 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: MVP Engagement Loop Validation should have all four engagement loop components                           00:09 +1 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: MVP Engagement Loop Validation should validate user value proposition                                    00:09 +2 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: MVP Engagement Loop Validation should validate user value proposition                                    00:09 +2 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: MVP Engagement Loop Validation should validate engagement frequency requirements                         00:09 +3 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: MVP Engagement Loop Validation should validate engagement frequency requirements                         00:09 +3 -2: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Feature Completeness Validation should have core screens implemented                                     00:09 +3 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Feature Completeness Validation should have core screens implemented [E]                                 
+  Expected: contains '_screen.dart'
+    Actual: 'dashboard/engagement_dashboard.dart'
+     Which: does not contain '_screen.dart'
+  Screen files should follow naming convention
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test/mvp_requirements_test.dart 72:9                main.<fn>.<fn>
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart -p vm --plain-name 'Feature Completeness Validation should have core screens implemented'
+00:09 +3 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Feature Completeness Validation should have core widgets implemented                                     00:09 +4 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Feature Completeness Validation should have core widgets implemented                                     00:09 +4 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Feature Completeness Validation should have core services implemented                                    00:09 +5 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Feature Completeness Validation should have core services implemented                                    00:09 +5 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: User Experience Requirements should validate accessibility requirements                                  00:09 +6 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: User Experience Requirements should validate accessibility requirements                                  00:09 +6 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: User Experience Requirements should validate performance requirements                                    00:09 +7 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: User Experience Requirements should validate performance requirements                                    00:09 +7 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: User Experience Requirements should validate responsive design requirements                              00:09 +8 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: User Experience Requirements should validate responsive design requirements                              00:09 +8 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Business Logic Requirements should validate plant identification accuracy                                00:09 +9 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Business Logic Requirements should validate plant identification accuracy                                00:09 +9 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Business Logic Requirements should validate care recommendation logic                                    00:09 +10 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Business Logic Requirements should validate care recommendation logic                                   00:09 +10 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Business Logic Requirements should validate engagement scoring system                                   00:09 +11 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Business Logic Requirements should validate engagement scoring system                                   00:09 +11 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Technical Architecture Requirements should validate Flutter framework compliance                        00:09 +12 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Technical Architecture Requirements should validate Flutter framework compliance                        00:09 +12 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Technical Architecture Requirements should validate Firebase integration requirements                   00:09 +13 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Technical Architecture Requirements should validate Firebase integration requirements                   00:09 +13 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Technical Architecture Requirements should validate data persistence requirements                       00:09 +14 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: Technical Architecture Requirements should validate data persistence requirements                       00:09 +14 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: (tearDownAll)                                                                                           00:10 +14 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: (tearDownAll)                                                                                           Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+00:11 +14 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/mvp_requirements_test.dart: (tearDownAll)                                                                                           Package file_picker:linux references file_picker:linux as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: linux: default_package: file_picker` or add an inline implementation to file_picker via `platforms: linux:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: macos: default_package: file_picker` or add an inline implementation to file_picker via `platforms: macos:` `pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default implementation via `platforms: windows: default_package: file_picker` or add an inline implementation to file_picker via `platforms: windows:` `pluginClass` or `dartPluginClass`.
+
+00:11 +14 -3: loading /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart                                                                                                            00:11 +14 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test                                                                                     00:11 +15 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test                                                                                     00:11 +16 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test                                                                                     00:11 +17 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test                                                                                     00:11 +18 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test                                                                                     00:11 +18 -3: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test                                                                                     
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building AuthWrapper(dirty):
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  AuthWrapper AuthWrapper:file:///Users/joel.lawhon/Documents/smart_garden_coach/lib/main.dart:46:21
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      AuthWrapper.build (package:smart_garden_coach/main.dart:63:29)
+#5      StatelessElement.build (package:flutter/src/widgets/framework.dart:5791:49)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5723:15)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#8      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5705:5)
+#9      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5699:5)
+...     Normal element mounting (228 frames)
+#237    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#238    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#239    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (471 frames)
+#710    _InheritedProviderScopeElement.mount (package:provider/src/inherited_provider.dart:424:11)
+...     Normal element mounting (7 frames)
+#717    SingleChildWidgetElementMixin.mount (package:nested/nested.dart:222:11)
+...     Normal element mounting (7 frames)
+#724    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#725    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#726    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#727    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#728    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#729    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#730    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#731    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#732    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#733    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#734    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#735    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#736    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#737    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#738    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#739    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#740    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#741    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#742    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#743    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#744    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#745    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#746    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#747    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#748    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#749    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#750    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#751    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#752    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#753    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#754    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#755    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#756    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#757    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#758    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#759    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#760    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#761    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#762    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#763    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#764    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#765    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#766    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#767    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#768    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#769    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#770    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#771    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#772    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#773    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#774    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#775    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#776    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#777    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#778    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#779    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#780    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#781    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#782    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#783    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#784    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#785    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#786    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#787    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#788    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#789    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#790    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#791    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#794    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#795    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#796    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#799    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#800    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#801    main.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart:16:18)
+#802    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#803    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "0": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart:19:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart line 19
+The test description was:
+  Counter increments smoke test
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +18 -4: /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart: Counter increments smoke test [E]                                                                                 
+  Test failed. See exception logs above.
+  The test description was: Counter increments smoke test
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/widget_test.dart -p vm --plain-name 'Counter increments smoke test'
+00:11 +18 -4: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should render plant selection bar with plants                                        
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#76530]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:44:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:42:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Sweet Briar Rose": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:56:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart line 56
+The test description was:
+  should render plant selection bar with plants
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +18 -5: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should render plant selection bar with plants [E]                                    
+  Test failed. See exception logs above.
+  The test description was: should render plant selection bar with plants
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Tests should render plant selection bar with plants'
+00:11 +18 -5: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should allow plant selection                                                         00:11 +18 -5: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should allow plant selection                                                         
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#20095]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:66:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:64:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Sweet Briar Rose": []" (used in a call to "tap()") could not
+find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2009:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1861:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1041:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:78:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  should allow plant selection
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +18 -6: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should allow plant selection [E]                                                     
+  Test failed. See exception logs above.
+  The test description was: should allow plant selection
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Tests should allow plant selection'
+00:11 +18 -6: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should show yard customization button                                                00:12 +18 -6: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should show yard customization button                                                00:12 +18 -6: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should show yard customization button                                                
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#57bb0]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:88:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:86:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Customize Yard": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:100:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart line 100
+The test description was:
+  should show yard customization button
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +18 -7: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should show yard customization button [E]                                            
+  Test failed. See exception logs above.
+  The test description was: should show yard customization button
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Tests should show yard customization button'
+00:12 +18 -7: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should handle empty plant list                                                       00:12 +18 -7: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should handle empty plant list                                                       
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#6d43c]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:107:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:105:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Customize Yard": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:119:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart line 119
+The test description was:
+  should handle empty plant list
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +18 -8: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should handle empty plant list [E]                                                   
+  Test failed. See exception logs above.
+  The test description was: should handle empty plant list
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Tests should handle empty plant list'
+00:12 +18 -8: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should render yard map area                                                          00:12 +18 -8: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should render yard map area                                                          
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#6a82b]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:128:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:126:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "GestureDetector": []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:141:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart line 141
+The test description was:
+  should render yard map area
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +18 -9: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Tests should render yard map area [E]                                                      
+  Test failed. See exception logs above.
+  The test description was: should render yard map area
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Tests should render yard map area'
+00:12 +18 -9: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Interaction Validation should respond to tap gestures when plant selected                  00:12 +18 -9: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Interaction Validation should respond to tap gestures when plant selected                  
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#6b306]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:162:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:160:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Test Plant": []" (used in a call to "tap()") could not find
+any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2009:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1861:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1041:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:174:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  should respond to tap gestures when plant selected
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +18 -10: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Interaction Validation should respond to tap gestures when plant selected [E]             
+  Test failed. See exception logs above.
+  The test description was: should respond to tap gestures when plant selected
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Interaction Validation should respond to tap gestures when plant selected'
+00:12 +18 -10: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Interaction Validation should show plant info dialog when tapping placed plant            00:12 +18 -10: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Interaction Validation should show plant info dialog when tapping placed plant            
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following FirebaseException was thrown building KeyedSubtree-[GlobalKey#fb7e1]:
+[core/no-app] No Firebase App '[DEFAULT]' has been created - call Firebase.initializeApp()
+
+The relevant error-causing widget was:
+  Scaffold
+  Scaffold:file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:205:17
+
+When the exception was thrown, this was the stack:
+#0      MethodChannelFirebase.app (package:firebase_core_platform_interface/src/method_channel/method_channel_firebase.dart:195:5)
+#1      Firebase.app (package:firebase_core/src/firebase.dart:56:41)
+#2      FirebaseAuth.instance (package:firebase_auth/src/firebase_auth.dart:38:47)
+#3      new FirebaseService (package:smart_garden_coach/services/firebase_service.dart:68:43)
+#4      new _YardMapWidgetState (package:smart_garden_coach/widgets/yard_map_widget.dart:21:44)
+#5      YardMapWidget.createState (package:smart_garden_coach/widgets/yard_map_widget.dart:17:41)
+#6      new StatefulElement (package:flutter/src/widgets/framework.dart:5804:60)
+#7      StatefulWidget.createElement (package:flutter/src/widgets/framework.dart:779:38)
+...     Normal element mounting (25 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (332 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7169:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7185:32)
+...     Normal element mounting (465 frames)
+#833    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4548:16)
+#834    Element.updateChild (package:flutter/src/widgets/framework.dart:3998:20)
+#835    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#836    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#837    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#838    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#839    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#840    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#841    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#842    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#843    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#844    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#845    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#846    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#847    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#848    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#851    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#852    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#853    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#865    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#866    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#867    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#870    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#871    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#872    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#873    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#874    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#875    ProxyElement.update (package:flutter/src/widgets/framework.dart:6051:5)
+#876    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#877    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#878    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#879    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#880    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#882    StatelessElement.update (package:flutter/src/widgets/framework.dart:5797:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5747:16)
+#885    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5884:11)
+#886    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#887    StatefulElement.update (package:flutter/src/widgets/framework.dart:5909:5)
+#888    Element.updateChild (package:flutter/src/widgets/framework.dart:3982:15)
+#889    RootElement._rebuild (package:flutter/src/widgets/binding.dart:1716:16)
+#890    RootElement.update (package:flutter/src/widgets/binding.dart:1694:5)
+#891    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:1708:7)
+#892    Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#893    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#894    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#895    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#896    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:1506:19)
+#897    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#898    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#899    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#900    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1335:9)
+#903    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#904    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#905    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#908    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#909    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#910    main.<anonymous closure>.<anonymous closure> (file:///Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart:203:20)
+#911    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#912    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +18 -11: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapWidget Interaction Validation should show plant info dialog when tapping placed plant [E]        
+  Test failed. See exception logs above.
+  The test description was: should show plant info dialog when tapping placed plant
+  
+
+To run this test again: /Users/joel.lawhon/flutter/bin/cache/dart-sdk/bin/dart test /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart -p vm --plain-name 'YardMapWidget Interaction Validation should show plant info dialog when tapping placed plant'
+00:12 +18 -11: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapPainter Validation should create painter with background widget                                  00:12 +19 -11: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapPainter Validation should create painter with background widget                                  00:12 +19 -11: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapPainter Validation should indicate when repainting is not needed                                 00:12 +20 -11: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: YardMapPainter Validation should indicate when repainting is not needed                                 00:12 +20 -11: /Users/joel.lawhon/Documents/smart_garden_coach/test/yard_map_widget_test.dart: (tearDownAll)                                                                                           00:12 +20 -11: Some tests failed.                                                                                                                                                                      
+[0;34m[INFO][0m Integration test directory found
+[1;33m[WARNING][0m Integration tests require manual execution with test device
+[0;34m[INFO][0m === FEATURE VALIDATION ===
+[0;32m[SUCCESS][0m Firebase dependencies found in pubspec.yaml
+[0;32m[SUCCESS][0m Plant placement functionality detected
+[0;32m[SUCCESS][0m Yard customization functionality detected
+[0;34m[INFO][0m === GENERATING FINAL REPORT ===
+
+=== SUMMARY REPORT ===
+Brand Colors: 5/5
+Core Files: 7/7
+Build Status: SUCCESS
+[0;32m[SUCCESS][0m Build validation passed
+[0;34m[INFO][0m Generating requirements compliance checklist...
+[0;32m[SUCCESS][0m Compliance report generated: requirements_compliance.md
+[0;32m[SUCCESS][0m Automated validation completed successfully
+[0;34m[INFO][0m Next step: Manual testing and feature validation

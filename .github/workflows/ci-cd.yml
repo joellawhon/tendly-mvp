@@ -1,0 +1,309 @@
+name: Smart Garden Coach CI/CD
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.16.x'
+        channel: 'stable'
+    
+    - name: Cache Flutter dependencies
+      uses: actions/cache@v3
+      with:
+        path: |
+          ~/.pub-cache
+          build/
+        key: ${{ runner.os }}-flutter-${{ hashFiles('**/pubspec.lock') }}
+        restore-keys: |
+          ${{ runner.os }}-flutter-
+    
+    - name: Install dependencies
+      run: flutter pub get
+    
+    - name: Verify Flutter installation
+      run: flutter doctor -v
+    
+    - name: Run static analysis
+      run: flutter analyze
+    
+    - name: Run unit tests
+      run: flutter test --coverage
+    
+    - name: Run requirements validation tests
+      run: |
+        flutter test test/brand_theme_test.dart
+        flutter test test/plant_model_test.dart
+        flutter test test/firebase_service_test.dart
+        flutter test test/mvp_requirements_test.dart
+    
+    - name: Build for web
+      run: flutter build web --no-sound-null-safety
+    
+    - name: Run custom requirements validation
+      run: |
+        chmod +x build_and_test.sh
+        ./build_and_test.sh
+    
+    - name: Upload test coverage
+      uses: codecov/codecov-action@v3
+      with:
+        file: coverage/lcov.info
+        name: smart-garden-coach-coverage
+    
+    - name: Upload build artifacts
+      uses: actions/upload-artifact@v3
+      with:
+        name: web-build
+        path: build/web/
+    
+    - name: Upload requirements compliance report
+      uses: actions/upload-artifact@v3
+      with:
+        name: requirements-compliance
+        path: |
+          requirements_compliance.md
+          build_test_log.txt
+    
+    - name: Comment PR with results
+      if: github.event_name == 'pull_request'
+      uses: actions/github-script@v6
+      with:
+        script: |
+          const fs = require('fs');
+          
+          let comment = '## 🚀 Automated Build & Test Results\n\n';
+          
+          try {
+            const compliance = fs.readFileSync('requirements_compliance.md', 'utf8');
+            comment += '### Requirements Compliance\n\n';
+            comment += compliance;
+          } catch (e) {
+            comment += '⚠️ Requirements compliance report not found\n\n';
+          }
+          
+          try {
+            const log = fs.readFileSync('build_test_log.txt', 'utf8');
+            const lines = log.split('\n');
+            const summary = lines.filter(line => 
+              line.includes('[SUCCESS]') || 
+              line.includes('[ERROR]') || 
+              line.includes('[WARNING]')
+            ).slice(-10);
+            
+            comment += '### Recent Test Results\n\n```\n';
+            comment += summary.join('\n');
+            comment += '\n```\n';
+          } catch (e) {
+            comment += '⚠️ Build log not found\n';
+          }
+          
+          comment += '\n### Next Steps\n';
+          comment += '- ✅ Review automated test results\n';
+          comment += '- 🔍 Check requirements compliance\n';
+          comment += '- 🧪 Run manual testing if needed\n';
+          comment += '- 🚀 Deploy if all checks pass\n';
+          
+          github.rest.issues.createComment({
+            issue_number: context.issue.number,
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            body: comment
+          });
+
+  integration-tests:
+    runs-on: ubuntu-latest
+    needs: test-and-validate
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.16.x'
+        channel: 'stable'
+    
+    - name: Install dependencies
+      run: flutter pub get
+    
+    - name: Run integration tests
+      run: |
+        echo "Integration tests would run here with Firebase Test Lab"
+        echo "flutter test integration_test/app_test.dart"
+        # Actual command would require Firebase project setup:
+        # gcloud firebase test android run --type instrumentation \
+        #   --app build/app/outputs/apk/debug/app-debug.apk \
+        #   --test build/app/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+    
+    - name: Generate test report
+      run: |
+        echo "# Integration Test Report" > integration_test_report.md
+        echo "Date: $(date)" >> integration_test_report.md
+        echo "" >> integration_test_report.md
+        echo "## Test Status" >> integration_test_report.md
+        echo "- [ ] User onboarding workflow" >> integration_test_report.md
+        echo "- [ ] Plant identification workflow" >> integration_test_report.md
+        echo "- [ ] Yard map interaction workflow" >> integration_test_report.md
+        echo "- [ ] Yard customization workflow" >> integration_test_report.md
+        echo "- [ ] Engagement dashboard workflow" >> integration_test_report.md
+        echo "" >> integration_test_report.md
+        echo "Note: Integration tests require Firebase Test Lab setup" >> integration_test_report.md
+    
+    - name: Upload integration test report
+      uses: actions/upload-artifact@v3
+      with:
+        name: integration-test-report
+        path: integration_test_report.md
+
+  security-audit:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.16.x'
+        channel: 'stable'
+    
+    - name: Install dependencies
+      run: flutter pub get
+    
+    - name: Audit dependencies
+      run: |
+        flutter pub deps
+        echo "Checking for known security vulnerabilities..."
+        # Add security scanning tools here
+    
+    - name: Check for secrets
+      run: |
+        echo "Scanning for accidentally committed secrets..."
+        if grep -r "AIza\|AAAA\|firebase\|secret\|password" lib/ --exclude-dir=.git; then
+          echo "⚠️ Potential secrets found in code"
+          exit 1
+        else
+          echo "✅ No obvious secrets found"
+        fi
+
+  deployment-staging:
+    runs-on: ubuntu-latest
+    needs: [test-and-validate, integration-tests]
+    if: github.ref == 'refs/heads/develop'
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.16.x'
+        channel: 'stable'
+    
+    - name: Install dependencies
+      run: flutter pub get
+    
+    - name: Build for staging
+      run: flutter build web --no-sound-null-safety
+    
+    - name: Deploy to staging
+      run: |
+        echo "Would deploy to staging environment here"
+        echo "This could use Firebase Hosting, Netlify, or other services"
+        # firebase deploy --only hosting:staging
+    
+    - name: Run smoke tests
+      run: |
+        echo "Running smoke tests on staging deployment"
+        echo "Verify app loads and critical features work"
+
+  deployment-production:
+    runs-on: ubuntu-latest
+    needs: [test-and-validate, integration-tests, security-audit]
+    if: github.ref == 'refs/heads/main'
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.16.x'
+        channel: 'stable'
+    
+    - name: Install dependencies
+      run: flutter pub get
+    
+    - name: Build for production
+      run: flutter build web --no-sound-null-safety --release
+    
+    - name: Deploy to production
+      run: |
+        echo "Would deploy to production environment here"
+        echo "This requires manual approval and additional checks"
+        # firebase deploy --only hosting:production
+    
+    - name: Post-deployment tests
+      run: |
+        echo "Running post-deployment verification"
+        echo "Monitor key metrics and user experience"
+
+  weekly-requirements-check:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'schedule'
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.16.x'
+        channel: 'stable'
+    
+    - name: Install dependencies
+      run: flutter pub get
+    
+    - name: Run comprehensive requirements validation
+      run: |
+        chmod +x build_and_test.sh
+        ./build_and_test.sh
+    
+    - name: Generate weekly report
+      run: |
+        echo "# Weekly Requirements Compliance Report" > weekly_report.md
+        echo "Generated: $(date)" >> weekly_report.md
+        echo "" >> weekly_report.md
+        cat requirements_compliance.md >> weekly_report.md
+        echo "" >> weekly_report.md
+        echo "## Recommendations" >> weekly_report.md
+        echo "- Review any failing requirements" >> weekly_report.md
+        echo "- Update tests for new features" >> weekly_report.md
+        echo "- Verify MVP engagement metrics" >> weekly_report.md
+    
+    - name: Create issue for weekly review
+      uses: actions/github-script@v6
+      with:
+        script: |
+          const fs = require('fs');
+          const report = fs.readFileSync('weekly_report.md', 'utf8');
+          
+          github.rest.issues.create({
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            title: `Weekly Requirements Review - ${new Date().toISOString().split('T')[0]}`,
+            body: report,
+            labels: ['requirements', 'weekly-review']
+          });
